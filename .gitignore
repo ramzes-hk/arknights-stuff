@@ -7,7 +7,7 @@ yarn-error.log*
 pnpm-debug.log*
 lerna-debug.log*
 
-public/*_table.json
+*_table.json
 
 node_modules
 dist
